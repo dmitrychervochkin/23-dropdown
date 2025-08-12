@@ -1,0 +1,30 @@
+.app {
+    margin: 100px auto;
+    width: 500px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+    &__btn {
+        font-size: 20px;
+        padding: 15px;
+        border-radius: 15px;
+        border: none;
+        color: white;
+        background-color: rgb(168, 168, 240);
+        transition: background-color 0.2s;
+
+        &:hover {
+            background-color: rgb(148, 148, 238);
+            cursor: pointer;
+        }
+    }
+}
+.page {
+    font-size: 30px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -3;
+}

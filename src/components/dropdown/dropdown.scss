@@ -1,0 +1,30 @@
+.dropdown {
+    width: 300px;
+    border-radius: 20px;
+    font-size: 20px;
+    padding: 10px 0;
+    box-shadow: 0 0 10px 1px #a2a2a2;
+    transition: transform 0.3s;
+    background-color: white;
+
+    margin: 0 auto;
+
+    &__item {
+        padding: 10px 20px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        transition: background-color 0.2s;
+
+        &:hover {
+            background-color: #e2e2e2;
+            cursor: pointer;
+        }
+    }
+    &__item:first-child {
+        border-bottom: 1px solid #e2e2e2;
+    }
+}
+.dropdown-overlay {
+    overflow: hidden;
+}
